@@ -215,6 +215,7 @@
 | [MLOps Community Slack](https://mlops.community/) | Chat | Communauté très active de praticiens MLOps. |
 | [Hugging Face Discord](https://discord.com/invite/JfAtkvEtRb) | Chat | Communauté open-source, très réactive et bienveillante. |
 | [Papers With Code](https://paperswithcode.com/) | Site | Tous les papers SOTA avec le code associé. Indispensable pour la veille. |
+| [IA du Jour](https://iadujour.fr/) | Site | Annuaire gratuit de cas d’usage d’IA en français : chaque cas cite sa source ou est signalé comme scénario, avec un prompt à reprendre. |
 
 ### Podcasts
 
